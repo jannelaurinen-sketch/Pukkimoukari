@@ -19,3 +19,5 @@ Ohjaa SUNTTIa jäälauttojen välissä, kerää halot ja väistä pukkeja.
 Etsi risteilyohjus Hornetilla: pilvessä AMRAAM, pilven ulkopuolella tykki. Ohjaus puhelinta kallistamalla. Tekijä: Janne Laurinen.
 
 **[Lataa Hornet-torjunta.apk](https://github.com/jannelaurinen-sketch/Pukkimoukari/raw/main/Hornet-torjunta.apk)** (versio 1.0)
+
+iPhonella: **[avaa peli Safarissa](https://jannelaurinen-sketch.github.io/Pukkimoukari/hornet/)** ja valitse Jaa, Lisää Koti-valikkoon.
